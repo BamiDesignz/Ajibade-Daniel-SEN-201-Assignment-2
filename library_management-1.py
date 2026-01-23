@@ -1,0 +1,6 @@
+book_title = input("Enter book title: ")
+book_author = input("Enter book author: ")
+book_id = input("Enter book ID: ")
+print("Book Title:", book_title)
+print("Book Author:", book_author)
+print("Book ID:", book_id)
